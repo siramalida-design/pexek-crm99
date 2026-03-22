@@ -154,7 +154,7 @@ input:focus {
 <script>
   // En production (Vercel), les appels API vont vers Railway
   // En local, ils vont vers localhost:5000 via le proxy Vite
-  const API_BASE = window.__RAILWAY_URL__ || '';
+  const API_BASE = window.__RAILWAY_URL__ || "https://pexek-crm-21.up.railway.app";
 
   const token = localStorage.getItem('pexek_token');
   if (token) {

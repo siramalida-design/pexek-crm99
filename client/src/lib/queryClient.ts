@@ -1,7 +1,7 @@
 import { QueryClient, QueryFunction } from "@tanstack/react-query";
 
 // ── Production: pointe vers Railway. Dev: proxy Vite → localhost:5000
-export const API_BASE = import.meta.env.VITE_API_URL || "";
+export const API_BASE = import.meta.env.VITE_API_URL || "https://pexek-crm-21.up.railway.app";
 
 function getAuthHeaders(): Record<string, string> {
   const token = localStorage.getItem("pexek_token");
